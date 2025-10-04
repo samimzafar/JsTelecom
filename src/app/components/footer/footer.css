@@ -1,0 +1,65 @@
+/* footer.css */
+.footer {
+    /* padding: 40px 30px; */
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+    /* color: #555; */
+  }
+  
+  .footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .footer-section {
+    flex: 1;
+   
+    min-width: 200px;
+  }
+  .footer-image{
+    /* background-color: magenta; */
+  }
+  
+  .company-info p {
+    
+    font-size: 0.875rem;
+    line-height: 1.4;
+    font-family: "Manrope", sans-serif;
+    color: #232323;
+    font-weight: 500;
+    /* background-color: purple; */
+    margin-top: -23px;
+  }
+  
+  .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .social-links a {
+    color: var(--e-global-color-primary);
+    transition: color 0.3s;
+  }
+  
+  .social-links a:hover {
+    color: var(--e-global-color-secondary);
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.75rem;
+    color: #ffffff;
+    /* color: #1a1f2f; */
+    border-top: 1px solid #ddd;
+    /* margin-top: 20px; */
+    font-family: "Manrope", sans-serif;
+    
+    background-color: #2a2f3f;
+  }
+  

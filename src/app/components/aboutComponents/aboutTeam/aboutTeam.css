@@ -1,0 +1,168 @@
+.about-team {
+  background-color: #f5f5f5;
+  padding: 50px 20px;
+  color: #1a1f2f;
+  text-align: center;
+}
+
+.team-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-subtitle {
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  display: block;
+  font-family: "Manrope", sans-serif;
+}
+
+.team-title {
+  color: #fa721b;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  animation: fadeInDown 1s ease-out;
+}
+
+.team-section {
+  margin-bottom: 60px;
+}
+
+.team-section h2 {
+  font-size: 28px;
+  color: #1a1f2f;
+  margin-bottom: 30px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+
+.ceo-grid {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 20px;
+}
+
+.engineer-grid {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+  justify-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.team-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  width: 100%;
+  max-width: 200px;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-image {
+  margin-bottom: 20px;
+}
+
+.team-image img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fa721b;
+}
+
+.team-card h3 {
+  font-size: 20px;
+  color: #1a1f2f;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+
+.team-card p {
+  color: #fa721b;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Manrope", sans-serif;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .team-title {
+    font-size: 36px;
+  }
+  
+  .team-section h2 {
+    font-size: 24px;
+  }
+  
+  .ceo-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .staff-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .team-card {
+    width: 70vw;
+    max-width: none;
+    padding: 18px;
+  }
+  
+  .team-image img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-card {
+    width: 70vw;
+    max-width: none;
+  }
+  .staff-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .ceo-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .engineer-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

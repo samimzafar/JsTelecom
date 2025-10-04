@@ -1,0 +1,216 @@
+/* aboutMission.css */
+.mission-container {
+  padding: 80px 20px 10px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styles */
+.mission-header {
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.mission-subtitle {
+  /* color: #0066cc; */
+  color: #fa721b;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.mission-title {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -2px;
+  font-style: normal;
+  color: #1a1f2f;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.3;
+}
+
+/* Mission Statement Box */
+.mission-statement-box {
+  /* background: linear-gradient(135deg, #0066cc 0%, #004999 100%); */
+  background: linear-gradient(135deg, #ff7e36, #ffba4e);
+  border-radius: 15px;
+  padding: 40px;
+  color: white;
+  margin-bottom: 60px;
+  
+  text-align: center;
+  animation: slideIn 0.8s ease-out;
+}
+
+.statement-content h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-style: normal;
+}
+
+.statement-content p {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: "Manrope",sans-serif;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Values Grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.value-card {
+  /* background: #f8f9fa; */
+  
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon-wrapper {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #ff7e36, #ffba4e);
+  /* background: #0066cc; */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.value-icon {
+  color: white;
+  font-size: 24px;
+}
+
+.value-card h4 {
+  color: #1a1f2f;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2em;
+  letter-spacing: -0.5px;
+  margin-bottom: 15px;
+}
+
+.value-card p {
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Manrope",sans-serif;
+  line-height: 1.6;
+}
+
+/* Commitment Section */
+.commitment-section {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 40px;
+  margin-top: 60px;
+}
+
+.commitment-content h3 {
+  text-align: center;
+  color: #1a2a2f;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.commitment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.commitment-item {
+  animation: fadeIn 1s ease-out;
+}
+
+.commitment-number {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0066cc;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.commitment-item p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+      opacity: 0;
+      transform: translateX(-20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+  }
+  to {
+      opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mission-container {
+      padding: 40px 20px;
+  }
+
+  .mission-title {
+      font-size: 28px;
+  }
+
+  .mission-statement-box {
+      padding: 30px;
+  }
+
+  .values-grid {
+      grid-template-columns: 1fr;
+  }
+
+  .commitment-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+  }
+}

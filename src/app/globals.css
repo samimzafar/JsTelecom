@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Jost", sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  max-width: 100vw;
+}
+:root {
+  --e-global-color-primary: #1a1f2f;
+  --e-global-color-secondary: #fa721b;
+  --e-global-color-text: #7886a2;
+  --e-global-color-accent: #ffffff;
+  --e-global-color-ff665b3: #fea000;
+  --e-global-color-ed7d739: #7886a2;
+  --e-global-color-edf470d: #7886a21f;
+  --e-global-color-a4c49c7: #f5f5f5;
+  --e-global-color-1d0a626: #ffffff;
+  --e-global-typography-primary-font-family: "Jost";
+  --e-global-typography-primary-font-weight: 700;
+  --e-global-typography-primary-text-transform: capitalize;
+  --e-global-typography-primary-font-style: normal;
+  --e-global-typography-primary-text-decoration: none;
+  --e-global-typography-primary-line-height: 1.1em;
+  --e-global-typography-secondary-font-family: "Jost";
+  --e-global-typography-secondary-font-size: 15px;
+  --e-global-typography-secondary-font-weight: 600;
+  --e-global-typography-secondary-text-transform: uppercase;
+  --e-global-typography-secondary-font-style: normal;
+  --e-global-typography-secondary-text-decoration: none;
+  --e-global-typography-secondary-line-height: 1.8em;
+  --e-global-typography-secondary-letter-spacing: 1px;
+  --e-global-typography-text-font-family: "Manrope";
+  --e-global-typography-text-font-size: 15px;
+  --e-global-typography-text-font-weight: 500;
+  --e-global-typography-text-text-transform: none;
+  --e-global-typography-text-font-style: normal;
+  --e-global-typography-text-text-decoration: none;
+  --e-global-typography-text-line-height: 1.8em;
+  --e-global-typography-accent-font-family: "Poppins";
+  --e-global-typography-accent-font-size: 14px;
+  --e-global-typography-accent-font-weight: 500;
+  --e-global-typography-accent-text-transform: uppercase;
+  --e-global-typography-accent-font-style: normal;
+  --e-global-typography-accent-text-decoration: none;
+  --e-global-typography-accent-line-height: 1.8em;
+  --e-global-typography-9497b6b-font-family: "Jost";
+  --e-global-typography-9497b6b-font-size: 48.83px;
+  --e-global-typography-9497b6b-font-weight: 700;
+  --e-global-typography-9497b6b-text-transform: capitalize;
+  --e-global-typography-9497b6b-font-style: normal;
+  --e-global-typography-9497b6b-text-decoration: none;
+  --e-global-typography-9497b6b-line-height: 1.1em;
+  --e-global-typography-9497b6b-letter-spacing: -2px;
+  --e-global-typography-4d9b45e-font-family: "Jost";
+  --e-global-typography-4d9b45e-font-size: 39.06px;
+  --e-global-typography-4d9b45e-font-weight: 700;
+  --e-global-typography-4d9b45e-text-transform: capitalize;
+  --e-global-typography-4d9b45e-font-style: normal;
+}
